@@ -988,4 +988,5 @@ $('#copyLink').onclick=()=>copyLink($('#copyLink'),location.origin+location.path
 function burst(){ const c=document.createElement('div'); c.className='confetti'; const cols=['#F5C842','#F17FBE','#63B3FF','#34D3C0','#fff']; for(let i=0;i<40;i++){ const p=document.createElement('i'); p.style.left=Math.random()*100+'vw'; p.style.background=cols[i%5]; p.style.animationDelay=(Math.random()*.6)+'s'; c.appendChild(p); } document.body.appendChild(c); setTimeout(()=>c.remove(),3200); }
 
 </script>
+<script src="../oxy-report.js?v=1"></script>
 </body></html>
